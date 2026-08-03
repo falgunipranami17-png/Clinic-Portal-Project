@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Portal Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Clinic Portal Dashboard</h1>
+    <div class="dashboard">
+        <a href="{{url_for('add_patient')}}"><button >Add Patient</button></a>
+        <a href="{{url_for('patients')}}"><button>View Patient</button></a>
+        <a href="{{url_for('search')}}"><button>Search Patient</button></a>
+        <a href="{{url_for('logout')}}"><button>Logout</button></a>
+    </div>
+    
+</body>
+</html>

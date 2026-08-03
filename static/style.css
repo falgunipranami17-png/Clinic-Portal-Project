@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: #f4f7fc;
+    color: #333;
+}
+/* login css */
+.login-container{
+    width:600px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+h1,h2,h3{
+    text-align: center;
+    margin: 20px;
+    color: #0056b3;
+    
+}
+label{
+    font-weight: bold;
+}
+input, select, textarea{
+    width:225px;
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+input:focus,select:focus, textarea:focus{
+    outline: none;
+    border-color: #007bff;
+}
+/* button css */
+button{
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 15px;
+    align-items: center;
+}
+button:hover{
+    background: #0056b3;
+}
+/* form css */
+form{
+    width:550px;
+    margin: 30px auto;
+    background: #cbd5e0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+/* Dashboard css */
+.dashboard{
+    text-align: center;
+    margin-top: 60px;
+    padding: 40px;
+    gap:20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+.dashboard a{
+    text-decoration: none;
+    
+}
+.dashboard button{
+    width:225px;
+    height: 125px;
+    margin: 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    padding:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+.dashboard a:nth-child(1) button{
+    background:#27ae60;
+}
+
+.dashboard a:nth-child(2) button{
+    background:#3498db;
+}
+
+.dashboard a:nth-child(3) button{
+    background:#f39c12;
+}
+
+.dashboard a:nth-child(4) button{
+    background:#e74c3c;
+}
+
+.dashboard a:nth-child(1) button:hover{
+    background:#1e8449;
+}
+
+.dashboard a:nth-child(2) button:hover{
+    background:#2471a3;
+}
+
+.dashboard a:nth-child(3) button:hover{
+    background:#d68910;
+}
+
+.dashboard a:nth-child(4) button:hover{
+    background:#c0392b;
+}
+
+/* table css */
+table{
+    width:97%;
+    margin:10px auto;
+    border-collapse:collapse;
+    background:white;
+}
+table th{
+    background: #007bff;
+    color: white;
+    padding: 5px;
+}
+table td{
+    padding: 5px;
+    border:1px solid #ddd;
+    text-align: center;
+}
+table tr:nth-child(even){
+    background: #f2f2f2;
+}
+table tr:hover{
+    background: #e8f0ff;
+}
+/* link css */
+a{
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    
+}
+a:hover{
+    color: #0056b3;
+}
+
+/* responsive css */
+@media(max-width:768px){
+    form,.login-container{
+        width:90%;
+    }
+    table{
+        font-size: 13px;
+    }
+    button{
+        width: 100%;
+        margin-top: 10px;
+    }
+}
